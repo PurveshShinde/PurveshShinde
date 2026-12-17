@@ -47,8 +47,8 @@ A passionate **Full-Stack & Backend Developer** with hands-on experience in buil
 
 ### Featured Projects
 
-### <a href="https://github.com/PurveshShinde/Neko-Music" target="_blank"><img align="right" src="https://img.shields.io/badge/Source_Code-FFFFFF?style=flat&logo=github&logoColor=black" alt="Source Code" /></a><a href="https://github.com/PurveshShinde/Neko-Music/releases/latest/download/nekomusic-v0.2.7-universal.apk" target="_blank"><img align="right" src="https://img.shields.io/badge/Download_APK-4D7EA8?style=flat&logo=android&logoColor=white" alt="Download APK" /></a><a href="https://github.com/PurveshShinde/Neko-Music" target="_blank">Neko Music</a>
-An open-source, ad-free Android music streaming client built natively with **Kotlin, Jetpack Compose, and Media3 ExoPlayer**. Powered by the YouTube Music InnerTube API, it features native Bit-Perfect USB DAC output, multi-source synchronized lyrics, a parametric equalizer, and a Material 3 UI with AMOLED dark mode.
+### <a href="https://github.com/PurveshShinde/Neko-Music" target="_blank"><img align="right" src="https://img.shields.io/badge/Source_Code-FFFFFF?style=flat&logo=github&logoColor=black" alt="Source Code" /></a><a href="https://github.com/PurveshShinde/Neko-Music/releases/latest/download/NekoMusic_Universal.apk" target="_blank"><img align="right" src="https://img.shields.io/badge/Download_APK-4D7EA8?style=flat&logo=android&logoColor=white" alt="Download APK" /></a><a href="https://github.com/PurveshShinde/Neko-Music" target="_blank">Neko Music</a>
+An open-source, ad-free Android music streaming client built natively with **Kotlin, Jetpack Compose, and Media3 ExoPlayer**. Powered by the YouTube Music InnerTube API, it features native Bit-Perfect USB DAC output, multi-source synchronized lyrics, a parametric equalizer, and a Material 3 UI with AMOLED dark mode. A lighter **ARM64** build is also available in the [releases](https://github.com/PurveshShinde/Neko-Music/releases/latest) if you prefer it over the universal APK.
 
 <br>
 
